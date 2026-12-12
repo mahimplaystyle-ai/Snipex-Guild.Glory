@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # ==============================================================================
-#  DEV ABIR BR RANK GLORY — Master Web System & Core Automation
-#  Brand: DEV ABIR GLORY | Mode: Battle Royale (BR Rank Glory) | Architecture: AIOHTTP Web
+#  SNIPEX FF BR RANK GLORY — Master Web System & Core Automation
+#  Brand: SNIPEX FF GLORY | Mode: Battle Royale (BR Rank Glory) | Architecture: AIOHTTP Web
 # ==============================================================================
 
 import asyncio
